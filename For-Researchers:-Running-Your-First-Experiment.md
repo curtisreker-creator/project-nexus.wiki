@@ -1,5 +1,3 @@
-# For Researchers: Running Your First Experiment
-
 Welcome to Project NEXUS! This guide provides a step-by-step tutorial to get you from cloning the repository to running your first baseline multi-agent training experiment.
 
 Our goal is to get you up and running in under 15 minutes.
